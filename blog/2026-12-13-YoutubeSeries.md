@@ -6,6 +6,10 @@ tags: [security, powershell, msgraph, maester, entra, youtube]
 description: Something i always felt missing for Maester, I know starting out in IT can be hard and even harder with tons of portals in Azure, Entra, M365, Exchange and so on, my goal is to make that step easier.
 ---
 
+Something i always felt missing for Maester, I know starting out in IT can be hard and even harder with tons of portals in Azure, Entra, M365, Exchange and so on, my goal is to make that step easier.
+
+<!-- truncate -->
+
 ## Intro
 
 Well hello there ever had the frustration of finding a specific setting burried somewhere 3 layers deep or almost as if it was hidden on purpose?
